@@ -1,0 +1,20 @@
+@font-face {
+    font-family: kanit;
+    src: url(../public/Kanit-Regular.woff);
+}
+
+.app{
+    
+    font-family: kanit;
+    .sticky-navber {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+
+    .link{
+        color: black;
+        text-decoration: none;
+
+    }
+}
